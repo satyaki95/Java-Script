@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q65 - User Profile</title>
+  </head>
+  <body>
+    <h1>User Profile Management</h1>
+    <form id="profileForm">
+      <input id="name" type="text" placeholder="Name" required />
+      <input id="email" type="email" placeholder="Email" required />
+      <input id="phone" type="tel" placeholder="Phone" required />
+      <button id="saveButton" type="submit">Add Profile</button>
+    </form>
+
+    <h2>Saved Profile</h2>
+    <div id="profile"></div>
+
+    <script>
+      const form = document.getElementById("profileForm");
+      const profileElement = document.getElementById("profile");
+      const saveButton = document.getElementById("saveButton");
+      let profile = JSON.parse(localStorage.getItem("userProfile"));
+
+      function renderProfile() {
+        profileElement.replaceChildren();
+
+        if (!profile) {
+          profileElement.textContent = "No profile saved.";
+          saveButton.textContent = "Add Profile";
+          return;
+        }
+
+        const name = document.createElement("p");
+        name.textContent = `Name: ${profile.name}`;
+        const email = document.createElement("p");
+        email.textContent = `Email: ${profile.email}`;
+        const phone = document.createElement("p");
+        phone.textContent = `Phone: ${profile.phone}`;
+
+        const editButton = document.createElement("button");
+        editButton.textContent = "Edit";
+        editButton.addEventListener("click", () => {
+          document.getElementById("name").value = profile.name;
+          document.getElementById("email").value = profile.email;
+          document.getElementById("phone").value = profile.phone;
+          saveButton.textContent = "Save Changes";
+        });
+
+        const deleteButton = document.createElement("button");
+        deleteButton.textContent = "Delete";
+        deleteButton.addEventListener("click", () => {
+          localStorage.removeItem("userProfile");
+          profile = null;
+          form.reset();
+          renderProfile();
+        });
+
+        profileElement.append(name, email, phone, editButton, " ", deleteButton);
+        saveButton.textContent = "Add Profile";
+      }
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        profile = {
+          name: document.getElementById("name").value.trim(),
+          email: document.getElementById("email").value.trim(),
+          phone: document.getElementById("phone").value.trim(),
+        };
+        localStorage.setItem("userProfile", JSON.stringify(profile));
+        form.reset();
+        renderProfile();
+      });
+
+      renderProfile();
+    </script>
+  </body>
+</html>

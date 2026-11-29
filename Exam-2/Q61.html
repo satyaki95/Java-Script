@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q61 - Registration System</title>
+  </head>
+  <body>
+    <h1>User Registration</h1>
+    <p>Classroom demo only: never use real passwords. Passwords are stored as a demo hash.</p>
+    <form id="registrationForm">
+      <input id="name" type="text" placeholder="Name" required />
+      <input id="email" type="email" placeholder="Email" required />
+      <input id="password" type="password" placeholder="Demo password" required />
+      <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+
+    <script>
+      const form = document.getElementById("registrationForm");
+      const message = document.getElementById("message");
+
+      async function demoHash(value) {
+        const encoded = new TextEncoder().encode(value);
+        const hash = await crypto.subtle.digest("SHA-256", encoded);
+        return Array.from(new Uint8Array(hash))
+          .map((byte) => byte.toString(16).padStart(2, "0"))
+          .join("");
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim().toLowerCase();
+        const password = document.getElementById("password").value;
+        const users = JSON.parse(localStorage.getItem("demoUsers")) || [];
+
+        if (users.some((user) => user.email === email)) {
+          message.textContent = "This email is already registered.";
+          return;
+        }
+
+        users.push({
+          name,
+          email,
+          passwordHash: await demoHash(password),
+        });
+        localStorage.setItem("demoUsers", JSON.stringify(users));
+        form.reset();
+        message.textContent = "Registration saved successfully.";
+      });
+    </script>
+  </body>
+</html>

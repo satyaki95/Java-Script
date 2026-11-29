@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q62 - Login System</title>
+  </head>
+  <body>
+    <h1>Demo Login</h1>
+    <p>Production authentication must use a secure backend.</p>
+    <form id="loginForm">
+      <input id="email" type="email" placeholder="Email" required />
+      <input id="password" type="password" placeholder="Demo password" required />
+      <button type="submit">Login</button>
+    </form>
+    <p id="message"></p>
+
+    <script>
+      const form = document.getElementById("loginForm");
+      const message = document.getElementById("message");
+
+      async function demoHash(value) {
+        const encoded = new TextEncoder().encode(value);
+        const hash = await crypto.subtle.digest("SHA-256", encoded);
+        return Array.from(new Uint8Array(hash))
+          .map((byte) => byte.toString(16).padStart(2, "0"))
+          .join("");
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const email = document.getElementById("email").value.trim().toLowerCase();
+        const password = document.getElementById("password").value;
+        const users = JSON.parse(localStorage.getItem("demoUsers")) || [];
+        const passwordHash = await demoHash(password);
+        const user = users.find(
+          (item) => item.email === email && item.passwordHash === passwordHash,
+        );
+
+        if (user) {
+          localStorage.setItem("loggedInUser", JSON.stringify(user));
+          message.textContent = `Welcome, ${user.name}!`;
+        } else {
+          message.textContent = "Invalid email or demo password.";
+        }
+      });
+    </script>
+  </body>
+</html>
