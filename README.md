@@ -9,7 +9,7 @@ A collection of JavaScript practice exercises covering fundamental concepts, arr
 | `Array-Methods/` | Examples of JavaScript array methods |
 | `Exam-1/` | Practice questions and solutions for Exam 1 |
 | `Exam-2/` | Practice questions and solutions for Exam 2 |
-| `String-Methods/` | String method examples |
+| `Exam-3/` | Browser-based JavaScript examples |
 
 ## Requirements
 
@@ -25,10 +25,12 @@ node Exam-2/Q01.js
 node Array-Methods/at.js
 ```
 
-Open an HTML example in a browser:
+Open an HTML example directly in a browser:
 
 ```text
 Exam-1/Q27.html
+Exam-2/Q61.html
+Exam-3/index.html
 ```
 
 ## Topics
@@ -37,5 +39,5 @@ Exam-1/Q27.html
 - Functions and arrow functions
 - Conditional statements and loops
 - Arrays and array methods
-- String methods
 - Objects and basic problem-solving
+- Browser DOM and JavaScript modules
