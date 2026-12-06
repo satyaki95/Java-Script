@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Exam 3</title>
+  </head>
+  <body>
+    <h1>User Information</h1>
+    <div>
+      <form id="form">
+        <div>
+          <label for="name">Name </label>
+          <input type="text" id="name" minlength="3" required />
+        </div>
+        <div>
+          <label for="email">Email </label>
+          <input type="email" id="email" required />
+        </div>
+        <div>
+          <label for="age">Age </label>
+          <input type="number" id="age" min="18" max="60" required />
+        </div>
+        <div>
+          <label for="city">City </label>
+          <input type="text" id="city" minlength="2" required />
+        </div>
+        <div>
+          <button type="submit" id="submit">Save</button>
+        </div>
+      </form>
+
+      <div id="container"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
