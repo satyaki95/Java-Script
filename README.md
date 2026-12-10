@@ -1,6 +1,6 @@
 # Java-Script
 
-A collection of JavaScript practice exercises covering fundamental concepts, array methods, and exam-style problems.
+A collection of JavaScript practice exercises covering fundamental concepts, common JavaScript methods, asynchronous patterns, and exam-style problems.
 
 ## Repository Structure
 
@@ -9,6 +9,7 @@ A collection of JavaScript practice exercises covering fundamental concepts, arr
 | `Array-Methods/` | Examples of JavaScript array methods |
 | `Asynchronous/` | Examples of asynchronous JavaScript patterns |
 | `Object-Methods/` | Examples of JavaScript object methods |
+| `String-Methods/` | Examples of JavaScript string methods |
 | `Exam-1/` | Practice questions and solutions for Exam 1 |
 | `Exam-2/` | Practice questions and solutions for Exam 2 |
 | `Exam-3/` | Browser-based JavaScript examples |
@@ -26,6 +27,7 @@ node Exam-1/Q1.js
 node Exam-2/Q01.js
 node Array-Methods/at.js
 node Object-Methods/keys.js
+node String-Methods/includes.js
 node Asynchronous/asyncAwait.js
 ```
 
@@ -43,5 +45,7 @@ Exam-3/index.html
 - Functions and arrow functions
 - Conditional statements and loops
 - Arrays and array methods
+- Strings and string methods
 - Objects and basic problem-solving
+- Asynchronous JavaScript, Promises, and `async`/`await`
 - Browser DOM and JavaScript modules
