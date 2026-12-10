@@ -7,6 +7,7 @@ A collection of JavaScript practice exercises covering fundamental concepts, arr
 | Directory | Description |
 | --- | --- |
 | `Array-Methods/` | Examples of JavaScript array methods |
+| `Asynchronous/` | Examples of asynchronous JavaScript patterns |
 | `Object-Methods/` | Examples of JavaScript object methods |
 | `Exam-1/` | Practice questions and solutions for Exam 1 |
 | `Exam-2/` | Practice questions and solutions for Exam 2 |
@@ -25,6 +26,7 @@ node Exam-1/Q1.js
 node Exam-2/Q01.js
 node Array-Methods/at.js
 node Object-Methods/keys.js
+node Asynchronous/asyncAwait.js
 ```
 
 Open an HTML example directly in a browser:
