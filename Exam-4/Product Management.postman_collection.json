@@ -1,0 +1,200 @@
+{
+  "info": {
+    "_postman_id": "423cbe83-3fd4-4610-83c5-3f0c544dd366",
+    "name": "Product Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23753529"
+  },
+  "item": [
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Classic Cotton T-Shirt\",\r\n  \"description\": \"Comfortable everyday cotton T-shirt for casual wear.\",\r\n  \"shortDescription\": \"Premium cotton casual T-shirt\",\r\n  \"brand\": \"UrbanWear\",\r\n  \"category\": \"Clothing\",\r\n  \"price\": 999,\r\n  \"discountPrice\": 799,\r\n  \"currency\": \"INR\",\r\n  \"variants\": [\r\n    {\r\n      \"size\": \"M\",\r\n      \"color\": \"Blue\",\r\n      \"stock\": 50,\r\n      \"price\": 799\r\n    },\r\n    {\r\n      \"size\": \"L\",\r\n      \"color\": \"Black\",\r\n      \"stock\": 30,\r\n      \"price\": 799\r\n    }\r\n  ],\r\n  \"tags\": [\"cotton\", \"casual\", \"t-shirt\"],\r\n  \"status\": \"active\",\r\n  \"isDeleted\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Product By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products/6b2b9048b9300044bba0889e",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products",
+            "6b2b9048b9300044bba0889e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Product",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Classic Cotton T-Shirt\",\r\n  \"description\": \"Comfortable everyday cotton T-shirt for casual wear.\",\r\n  \"shortDescription\": \"Premium cotton casual T-shirt\",\r\n  \"brand\": \"UrbanWear\",\r\n  \"category\": \"Clothing\",\r\n  \"price\": 9000,\r\n  \"discountPrice\": 500,\r\n  \"currency\": \"INR\",\r\n  \"variants\": [\r\n    {\r\n      \"size\": \"M\",\r\n      \"color\": \"Blue\",\r\n      \"stock\": 50,\r\n      \"price\": 799\r\n    },\r\n    {\r\n      \"size\": \"L\",\r\n      \"color\": \"Black\",\r\n      \"stock\": 30,\r\n      \"price\": 799\r\n    }\r\n  ],\r\n  \"tags\": [\r\n    \"cotton\",\r\n    \"casual\",\r\n    \"t-shirt\"\r\n  ],\r\n  \"status\": \"active\",\r\n  \"isDeleted\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products/6b2b9048b9300044bba0889e",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products",
+            "6b2b9048b9300044bba0889e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Product",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products/6b2b9048b9300044bba0889e",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products",
+            "6b2b9048b9300044bba0889e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products/search?category=Clothing",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "category",
+              "value": "Clothing"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "All Three Search by Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3005/api/v1/products/search?brand=UrbanWear&category=Clothing&price=999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3005",
+          "path": [
+            "api",
+            "v1",
+            "products",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "brand",
+              "value": "UrbanWear"
+            },
+            {
+              "key": "category",
+              "value": "Clothing"
+            },
+            {
+              "key": "price",
+              "value": "999"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
