@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>31st December Celebration</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main
+      class="min-vh-100 d-flex align-items-center justify-content-center p-3"
+    >
+      <canvas id="confetti" aria-hidden="true"></canvas>
+
+      <section id="nameGate" class="card name-card text-center shadow-lg">
+        <div class="card-body p-4 p-sm-5">
+          <div class="card-twinkle-lights" aria-hidden="true">
+            <span class="tuni-wire"></span>
+            <i class="tuni-light tuni-red"></i>
+            <i class="tuni-light tuni-yellow"></i>
+            <i class="tuni-light tuni-blue"></i>
+            <i class="tuni-light tuni-green"></i>
+            <i class="tuni-light tuni-red"></i>
+            <i class="tuni-light tuni-yellow"></i>
+            <i class="tuni-light tuni-blue"></i>
+            <i class="tuni-light tuni-green"></i>
+          </div>
+          <div class="card-christmas-tree" aria-hidden="true">
+            <span class="card-tree-star">★</span>
+            <span class="card-tree-layer card-tree-top"></span>
+            <span class="card-tree-layer card-tree-middle"></span>
+            <span class="card-tree-layer card-tree-bottom"></span>
+            <span class="card-tree-trunk"></span>
+            <span class="card-tree-light card-light-red"></span>
+            <span class="card-tree-light card-light-gold"></span>
+            <span class="card-tree-light card-light-blue"></span>
+            <span class="tree-gift gift-red"></span>
+            <span class="tree-gift gift-gold"></span>
+            <span class="tree-gift gift-green"></span>
+          </div>
+          <div class="sparkle mb-3" aria-hidden="true">✦</div>
+          <p class="text-uppercase letter-spacing mb-2">31 December</p>
+          <h1 class="display-6 fw-bold mb-3">Your New Year Awaits</h1>
+          <p class="card-instruction mb-4">
+            Enter your name to join the celebration.
+          </p>
+          <form id="nameForm" novalidate>
+            <label for="guestName" class="visually-hidden">Your name</label>
+            <input
+              id="guestName"
+              class="form-control form-control-lg text-center mb-3"
+              type="text"
+              placeholder="Your name"
+              maxlength="40"
+              required
+            />
+            <div id="nameError" class="text-danger small mb-3 d-none">
+              Please enter your name.
+            </div>
+            <button class="btn btn-celebrate btn-lg w-100" type="submit">
+              Celebrate 31 December
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section id="celebration" class="celebration text-center d-none">
+        <p
+          id="celebrationDate"
+          class="eyebrow text-uppercase letter-spacing mb-2"
+        >
+          31 December
+        </p>
+        <h1 class="display-3 fw-bold mb-2">
+          Cheers, <span id="guestNameDisplay"></span>!
+        </h1>
+        <div
+          class="satyaki-celebration d-flex align-items-center justify-content-center gap-3 mb-2"
+        >
+          <div class="wine-glass" aria-label="Red wine glass">
+            <div class="wine-glass-bowl">
+              <div class="wine"></div>
+            </div>
+            <div class="wine-glass-stem"></div>
+            <div class="wine-glass-base"></div>
+          </div>
+          <p class="satyaki-message mb-0">
+            Satyaki is celebrating with you 🎉
+          </p>
+          <div class="wine-glass" aria-label="Red wine glass">
+            <div class="wine-glass-bowl">
+              <div class="wine"></div>
+            </div>
+            <div class="wine-glass-stem"></div>
+            <div class="wine-glass-base"></div>
+          </div>
+        </div>
+        <p id="celebrationMessage" class="lead mb-4">
+          Countdown to the New Year
+        </p>
+
+        <div class="countdown-grid mx-auto mb-4" aria-live="polite">
+          <div class="time-card">
+            <strong id="days">00</strong>
+            <span>Days</span>
+          </div>
+          <div class="time-card">
+            <strong id="hours">00</strong>
+            <span>Hours</span>
+          </div>
+          <div class="time-card">
+            <strong id="minutes">00</strong>
+            <span>Minutes</span>
+          </div>
+          <div class="time-card">
+            <strong id="seconds">00</strong>
+            <span>Seconds</span>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
