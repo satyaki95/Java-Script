@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Srabanti Chatterjee | Biography</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Srabanti</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="navbarContent" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="photos.html">Photos</a></li>
+            <li class="nav-item"><a class="nav-link" href="bio.html">Bio</a></li>
+            <li class="nav-item"><a class="nav-link" href="birthday.html">Birthday Celebration</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7 text-center text-lg-start">
+              <p class="eyebrow mb-2">Indian actress • Bengali cinema</p>
+              <h1 class="display-3 fw-bold">Srabanti Chatterjee</h1>
+              <p class="lead hero-copy">A celebrated face of Bengali cinema, known for warmth, versatility and memorable performances.</p>
+              <a href="#bio" class="btn btn-light btn-lg rounded-pill px-4">Discover her story</a>
+            </div>
+            <div class="col-lg-5 text-center">
+              <img class="hero-photo img-fluid" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Srabanti_Chatterjee_-_Kolkata_2023-12-05_8555.jpg/960px-Srabanti_Chatterjee_-_Kolkata_2023-12-05_8555.jpg" alt="Srabanti Chatterjee" />
+            </div>
+          </div>
+          <div class="row g-3 home-previews">
+            <div class="col-md-6">
+              <a href="photos.html" class="home-preview-card">
+                <span class="home-preview-label">Photos</span>
+                <strong>Explore the gallery</strong>
+                <small>Browse 4 featured photos</small>
+              </a>
+            </div>
+            <div class="col-md-6">
+              <a href="bio.html" class="home-preview-card">
+                <span class="home-preview-label">Bio</span>
+                <strong>Read her story</strong>
+                <small>Career, birthplace and key details</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer py-4 text-center text-white">
+      <small>Srabanti Chatterjee Biography Website</small>
+    </footer>
+
+    <div id="confetti" aria-hidden="true"></div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="birthdayToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Birthday Celebration</strong>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div id="toastBody" class="toast-body"></div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
