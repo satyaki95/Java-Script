@@ -410,6 +410,16 @@ footer {
   background: #310917;
 }
 
+.visitor-counter {
+  color: rgba(255, 255, 255, .78);
+  font-size: .85rem;
+}
+
+.visitor-counter strong {
+  color: var(--gold);
+  font-size: 1rem;
+}
+
 #confetti {
   position: fixed;
   inset: 0;

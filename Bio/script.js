@@ -1,6 +1,26 @@
 const birthdayMonth = 7; // August (0-based)
 const birthdayDay = 13;
 
+const visitorCount = document.getElementById("visitorCount");
+if (visitorCount) {
+  try {
+    const visitsKey = "srabantiBiographyVisitCount";
+    const sessionKey = "srabantiBiographyVisitRecorded";
+    let visits = Number.parseInt(localStorage.getItem(visitsKey) || "0", 10);
+    if (!Number.isFinite(visits)) visits = 0;
+
+    if (!sessionStorage.getItem(sessionKey)) {
+      visits += 1;
+      localStorage.setItem(visitsKey, String(visits));
+      sessionStorage.setItem(sessionKey, "true");
+    }
+
+    visitorCount.textContent = visits.toLocaleString();
+  } catch {
+    visitorCount.textContent = "1";
+  }
+}
+
 function isBirthday(date = new Date()) {
   return date.getMonth() === birthdayMonth && date.getDate() === birthdayDay;
 }
