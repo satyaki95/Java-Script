@@ -421,6 +421,23 @@ section {
   align-items: center;
 }
 
+.birthday-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.birthday-page main {
+  flex: 1;
+  display: flex;
+}
+
+.birthday-page .birthday-section {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
 .birthday-card {
   max-width: 760px;
   padding: 20px;
