@@ -2,6 +2,7 @@
   --wine: #651d32;
   --rose: #b52c50;
   --gold: #f7c948;
+  --home-gradient: linear-gradient(125deg, #4a0f23 0%, #941d43 72%, #c44a69 100%);
 }
 
 html {
@@ -47,7 +48,36 @@ section {
 .hero-section {
   min-height: calc(100vh - 64px);
   color: #fff;
-  background: linear-gradient(125deg, #4a0f23 0%, #941d43 72%, #c44a69 100%);
+  background: var(--home-gradient);
+}
+
+.home-background {
+  color: #fff;
+  background: var(--home-gradient);
+}
+
+.home-background .text-danger {
+  color: #ffd6df !important;
+}
+
+.home-background .text-secondary {
+  color: rgba(255, 255, 255, .78) !important;
+}
+
+.home-background .section-heading small a {
+  color: #ffd6df;
+}
+
+.home-background .table {
+  --bs-table-color: #fff;
+  --bs-table-bg: rgba(255, 255, 255, .08);
+  --bs-table-striped-bg: rgba(255, 255, 255, .14);
+  --bs-table-striped-color: #fff;
+  --bs-table-border-color: rgba(255, 255, 255, .25);
+}
+
+.home-background .lifestyle-card .text-secondary {
+  color: #6c757d !important;
 }
 
 .eyebrow {
@@ -111,6 +141,7 @@ section {
 .hero-photo {
   width: min(390px, 86%);
   aspect-ratio: 4 / 5;
+  margin-top: 24px;
   object-fit: cover;
   object-position: center top;
   border: 8px solid rgba(255,255,255,.18);
@@ -190,11 +221,14 @@ section {
 
 .fact-card {
   height: 100%;
-  background: #fff;
-  border-left: 4px solid var(--rose);
+  color: #fff;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-left: 4px solid var(--gold);
   border-radius: 8px;
   padding: 16px;
-  box-shadow: 0 8px 25px rgba(60,25,35,.08);
+  box-shadow: 0 8px 25px rgba(49, 9, 23, .18);
+  backdrop-filter: blur(8px);
 }
 
 .fact-card strong,
@@ -202,9 +236,13 @@ section {
   display: block;
 }
 
+.fact-card strong {
+  color: var(--gold);
+}
+
 .fact-card span {
   margin-top: 5px;
-  color: #6c6266;
+  color: #fff;
 }
 
 .film-poster {
@@ -338,9 +376,12 @@ section {
 
 .lifestyle-card {
   overflow: hidden;
-  background: #fff;
+  color: #fff;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .22);
   border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(49, 9, 23, .12);
+  box-shadow: 0 8px 24px rgba(49, 9, 23, .18);
+  backdrop-filter: blur(8px);
 }
 
 .lifestyle-card .preference-photo {
@@ -350,6 +391,23 @@ section {
 
 .lifestyle-card-body {
   padding: 18px;
+}
+
+.lifestyle-card-body h3,
+.lifestyle-card-body strong {
+  color: var(--gold);
+}
+
+.lifestyle-card-body p {
+  color: #fff;
+}
+
+.lifestyle-card-body .text-secondary {
+  color: rgba(255, 255, 255, .78) !important;
+}
+
+.lifestyle-card-body .lifestyle-note {
+  color: var(--gold);
 }
 
 .birthday-section {
@@ -454,6 +512,6 @@ footer {
     padding: 70px 0;
   }
   .hero-photo {
-    margin-top: 10px;
+    margin-top: 16px;
   }
 }
